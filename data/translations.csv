@@ -1,0 +1,85 @@
+translator,job,english,prompt_hash
+7B,S001_N,Monday is closed. Open from 9:00 to 17:00 daily (entry stops at 16:00).,30df9a7ac673748fdb48c0437655b202975965b639c69aa4d8fd09fd21756129
+7B,S001_A,"Monday is closed. From Tuesday to Sunday, the hours are 9:00-17:00 (entry stops at 16:00).",36a0870301ab9e65cb8d3d286a5801f846b0562bc3f7e8573ab4006492786300
+7B,S001_B,"From Tuesday to Sunday, the hours are 9:00 to 17:00 (entry stops at 16:00), with Monday being closed.",050f5f9bb0542ef27809e3529276fb890b4a9949d9d634b1975507a12cd194ed
+7B,S002_N,"In the isolation area of the first floor arrival hall of Terminal 2 (at HNA baggage inquiry counter on the east side, and airport baggage inquiry counter on the west side)",f4e8a6188650bd23d7c865f750c28840c5c9433618e327471d2cac5e1ed0e3fc
+7B,S002_A,"In Terminal T2 Level 1 Arrival Hall within the isolation area (Hainan Airlines baggage inquiry counter on the east side, airport baggage inquiry counter on the west side)",a12c67d5e1a7244a155d83e6d60fb26abcdec5bc98db93fbc0aee3e2070e656d
+7B,S002_B,"In Terminal 2, on the first floor arrival hall within the secure area (East side HNA baggage inquiry counter, West side airport baggage inquiry counter)",38ec35ce714e1bbf4e384262be296f9d10491df0a23f388af591a7d4715d4cbb
+7B,S003_N,"Luzhou ""Meizong"" is made with pork, shrimp, mushrooms, bamboo shoots as fillings, and is paired with a fresh broth simmered from shrimp heads and shells.",d29b90b50ed5a21b25625d20302f058566801dd34113bf8833aff3194c41595c
+7B,S003_A,"Lugu ""Rouzong"" is made with pork, shrimp, mushrooms, bamboo shoots as fillings, and is paired with a fresh broth simmered from shrimp heads and shells.",ba12a9ec76b21970b7f7719216aedde15969854e35235e64e73ddc44f5274483
+7B,S003_B,"Lugu ""Rouzong"" is made with pork, shrimp, mushrooms, and bamboo shoots as fillings, paired with a fresh broth simmered from shrimp heads and shells.",415776e01aded6fa85989d4789716b77b6dd0bc22ee8a39b11f59ce488e91cbf
+7B,S004_N,"The NETT on the menu indicates that the price already includes taxes and service charges. Tipping is not a common practice in Singapore, and it is not encouraged by the authorities.",011e8dc74f0046d94da2a0437928c6e1d91b6a3fe9a3090fe219926e78798e38
+7B,S004_A,"The NETT price on the menu indicates that the stated amount already includes taxes and service charges. In Singapore, tipping is not a common practice and is not encouraged by the authorities.",92152b9d9bbd6e51ce0ffa2885990ea6c86de6e988fdd64aae1f004659815718
+7B,S004_B,"The NETT on the menu indicates that the price before tax and service charge is included. In Singapore, tipping is not a common practice and is not encouraged by the authorities.",5b84a1e9009763076ea527f39859408dfdf4ebe7248555f835d812382828f76e
+7B,S005_N,"They offer an entry package for 99 kr that includes nationwide calls and texts, as well as 250MB of data valid for 14 days.",770db32eb2923f3e93478e51dd6e13fcd119036e25f3fc36987810578498e8f6
+7B,S005_A,"They offer an entry package for 99 kr that includes nationwide calls and texts, as well as 250MB of data valid for 14 days.",4d1aa4efce36e779a97fb379ba270eb4da98b0e06a6d1271a0434ccaf0f8410c
+7B,S005_B,"They offer a starter pack for 99 kr that includes nationwide calls and texts, as well as 250MB of data valid for 14 days.",67718ebbfb50a879539273aeb40b92e9ff7be5c5749b1a13ad3446a277652286
+7B,S006_N,"Check-in Check-in after 14:00, Check-out by 10:00.",efbc22b0c854f7f5d6df1ec092f701990437dddac1651c8e685ff62de1a9d1e2
+7B,S006_A,"Check-in is after 14:00 on the day of arrival, and check-out is before 10:00 on the day of departure.",9458bc239d832761d7721a55d5bf106e6b17cbc636736a3b47cd78154b6a5997
+7B,S006_B,"Check-in is after 14:00 on the day of arrival, and check-out is before 10:00 on the day of departure.",91631bb45b49d56e56d164d2fb53c7bebf2fbc6b8a6476dd6e7c7788121e81f1
+7B,S007_N,"Please queue up at the platform according to the arrows on the ground while waiting for the train, and do not cross the yellow safety line. Follow the principle of getting off before boarding.",1eb03b1a29929f255a28056acd24530b57036daa5412c7e063191501fae6e1a4
+7B,S007_A,"Please queue at the platform according to the floor arrows before the platform screen doors. Do not cross the yellow safety line while waiting, and follow the principle of boarding first and alighting last.",4b5b343b3d31e535b0b3bf73dea9b9e21eefb5aba7abbc87644cf30bd2fd1c3b
+7B,S007_B,"Please queue up at the platform according to the ground arrows in front of the platform screen doors. Do not cross the yellow safety line while waiting. Follow the principle of 'first off, then on.'",e8b054820d60ab9e27b549bc5100e195ede053ef1e1c2326541602c36aabf86c
+7B,S008_N,"At Sanyuanqiao Station, you can transfer to Line 10; at Dongzhimen Station, you can transfer to Lines 2 and 13.",b7f177e55eb5759da60c600ad65a3cdb961730e07c811fcb8f89d0eb90bbca21
+7B,S008_A,"At San Yuan Qiao station, you can transfer to Line 10; at Dong Zhi Men station, you can transfer to Lines 2 and 13.",6ce039c452209f6458f25a104a6d4a83ec14f94e34100b4f9bc626459bd204e9
+7B,S008_B,"At Sanyuanqiao Station, you can transfer to Line 10; at Dongzhimen Station, you can transfer to Lines 2 and 13.",452fa259028eac8dec82baf05ce877315d70f691b591836500ff59fe6f5becfa
+7B,S009_N,"When purchasing and picking up tickets from a convenience store, in addition to the ticket price, a handling fee of 10 yuan is required. OK Convenience Store charges an additional 8 yuan handling fee.",6ea1f8936f3ca82d4ef48cbafbe6c3d01eeea3ec6b878b5ddf6352af3b3d1901
+7B,S009_A,"When purchasing and picking up tickets at a convenience store, in addition to the ticket price, a handling fee of 10 yuan is required. OK Convenience Store charges 8 yuan for the handling fee.",4f30b8fef9bd04628fd55c1d1a1ee63d36037211364a48b484e41dde0cc1e4b2
+7B,S009_B,"When purchasing and picking up tickets from a convenience store, in addition to the ticket price, you need to pay a handling fee of 10 yuan. However, the OK convenience store specifies a handling fee of 8 yuan.",2431d11f96364068fb93167ca5ce10eefd322e173131ed79065dd813b30ecf85
+7B,S010_N,"Nasi lemak, traditionally eaten as breakfast, is usually served with anchovies and hard-boiled eggs.",b2325bdf00a4e6f926124cd59d31a994fe25315eccc2ad72af414a0eec9ee8c9
+7B,S010_A,"Nasi Lemak, a traditional dish, is typically served as breakfast. Its accompaniments usually include dried anchovies and eggs.",60568817c09342c3c95c563afdfd0a343c47c6162490e2846204b550b5209cc9
+7B,S010_B,Nasi lemak is traditionally served as breakfast. Its accompaniments typically include anchovies and egg.,eb761b1ac083d1ec0b624fa9b41d3b5e60f800d900f542cd1944c25287b918dc
+7B,S011_N,"Pickup Point: Pudong International Airport Terminal 2
+Time: 6:35 AM - 11:05 PM
+Stops at: Hongqiao T2 Departure Hall, Hongqiao Railway Station",b36368640999d611519e1a11fb5a2a3ff2767c75adf1896cfadf3c2b2f53ec85
+7B,S011_A,"Boarding Point: Pudong International Airport Terminal 2  
+Time: 6:35～23:05  
+Stops at: Hongqiao T2 Departure Hall, Hongqiao Railway Station",84c17384e7f8856868240a647e60f386ff958b61400cb53b52a182110597bd87
+7B,S011_B,"Boarding point: Pudong International Airport Terminal 2  
+Time: 6:35～23:05  
+Stops at: Hongqiao T2 Departure Hall, Hongqiao Railway Station",da7e4c140cf5387f61afde32bd1ed32c5e8344b5752652dcb95ce9223c2a8cf4
+7B,S012_N,"A 0.45-liter glass bottle of ""Siagon"" beer starts at 11,000 Vietnamese dong, but a 3,000 Vietnamese dong deposit may sometimes be charged.",e01a0fbdd892696cf30da3732dae81d603fa3229153801f488274a96e3aac9b6
+7B,S012_A,"A 0.45-liter glass bottle of ""Saigon"" beer starts at 11,000 Vietnamese dong, but a 3,000 Vietnamese dong deposit may sometimes be charged.",b9de433353a5a479dada5fd1bf4f2b1f3eadd40ef741d352972f4467c82953c8
+7B,S012_B,"A 0.45-liter glass bottle of ""Saigon"" beer starts at 11,000 Vietnamese dong, but a 3,000 Vietnamese dong deposit may sometimes be charged.",b39b517acbb346253ca6ff3e216ef6af5513321967199a1a2279b2dca29f60a7
+32B,S001_N,"Tuesdays to Sundays 9:00--17:00 (admission stops at 16:00), closed on Mondays.",30df9a7ac673748fdb48c0437655b202975965b639c69aa4d8fd09fd21756129
+32B,S001_A,"Tuesdays to Sundays 9:00--17:00 (admission stops at 16:00), closed on Mondays.",36a0870301ab9e65cb8d3d286a5801f846b0562bc3f7e8573ab4006492786300
+32B,S001_B,"Tuesdays to Sundays 9:00--17:00 (admission stops at 16:00), closed on Mondays.",050f5f9bb0542ef27809e3529276fb890b4a9949d9d634b1975507a12cd194ed
+32B,S002_N,"On the first floor of Terminal T2 in the arrivals hall within the restricted area (east side Hainan Airlines baggage inquiry counter, west side airport baggage inquiry counter).",f4e8a6188650bd23d7c865f750c28840c5c9433618e327471d2cac5e1ed0e3fc
+32B,S002_A,"On the first floor of Terminal T2 in the arrivals hall within the secured area (Hainan Airlines baggage inquiry counter on the east side, airport baggage inquiry counter on the west side).",a12c67d5e1a7244a155d83e6d60fb26abcdec5bc98db93fbc0aee3e2070e656d
+32B,S002_B,"On the first floor of Terminal T2 in the arrivals hall within the secured area (Hainan Airlines baggage inquiry counter on the east side, airport baggage inquiry counter on the west side).",38ec35ce714e1bbf4e384262be296f9d10491df0a23f388af591a7d4715d4cbb
+32B,S003_N,"Lujiang's ""sticky rice dumpling"" is filled with four ingredients: pork, sand shrimp, shiitake mushrooms, and bamboo shoots, served with a broth made by simmering shrimp heads and shells for freshness.",d29b90b50ed5a21b25625d20302f058566801dd34113bf8833aff3194c41595c
+32B,S003_A,"Luowan ""meat zongzi"" [stuffed with four ingredients: pork, sand shrimp, shiitake mushrooms, and bamboo shoots, served with a fresh broth simmered from shrimp heads and shells]",ba12a9ec76b21970b7f7719216aedde15969854e35235e64e73ddc44f5274483
+32B,S003_B,"Lugang ""meat zongzi"" [stuffed with four ingredients: pork, sand shrimp, shiitake mushrooms, and bamboo shoots, served with a broth made from boiling shrimp heads and shells]",415776e01aded6fa85989d4789716b77b6dd0bc22ee8a39b11f59ce488e91cbf
+32B,S004_N,"The NETT on the menu indicates that the price listed already includes tax and service charge. Tipping is not common in Singapore, and it is not officially encouraged.",011e8dc74f0046d94da2a0437928c6e1d91b6a3fe9a3090fe219926e78798e38
+32B,S004_A,"The term NETT on the menu indicates that the price listed already includes tax and service charge. Tipping is not customary in Singapore, and it is not officially encouraged.",92152b9d9bbd6e51ce0ffa2885990ea6c86de6e988fdd64aae1f004659815718
+32B,S004_B,"NETT on the menu indicates that the price listed already includes tax and service charge. In Singapore, it is not customary to leave a tip, and this practice is also not officially encouraged.",5b84a1e9009763076ea527f39859408dfdf4ebe7248555f835d812382828f76e
+32B,S005_N,"They offer a starter package for 99 kr, which includes national calls and text messages, as well as 250MB of data valid for 14 days.",770db32eb2923f3e93478e51dd6e13fcd119036e25f3fc36987810578498e8f6
+32B,S005_A,"They offer a starter package for 99 kr, which includes national calls and text messages, as well as 250MB of data valid for 14 days.",4d1aa4efce36e779a97fb379ba270eb4da98b0e06a6d1271a0434ccaf0f8410c
+32B,S005_B,"They offer a starter pack for 99 kr, which includes national calls and text messages, as well as 250MB of data valid for 14 days.",67718ebbfb50a879539273aeb40b92e9ff7be5c5749b1a13ad3446a277652286
+32B,S006_N,"Check-in after 14:00 on the check-in date, check-out before 10:00 on the check-out date.",efbc22b0c854f7f5d6df1ec092f701990437dddac1651c8e685ff62de1a9d1e2
+32B,S006_A,"Check-in after 14:00 on the check-in date, check-out before 10:00 on the check-out date.",9458bc239d832761d7721a55d5bf106e6b17cbc636736a3b47cd78154b6a5997
+32B,S006_B,"Check-in after 14:00 on the arrival date, check-out before 10:00 on the departure date.",91631bb45b49d56e56d164d2fb53c7bebf2fbc6b8a6476dd6e7c7788121e81f1
+32B,S007_N,"Before the platform screen doors, please queue for the train following the ground arrows. During the waiting period, do not cross the yellow safety line and follow the principle of letting passengers off before boarding.",1eb03b1a29929f255a28056acd24530b57036daa5412c7e063191501fae6e1a4
+32B,S007_A,"Before the platform screen doors, please queue to wait for the train according to the floor arrows. Do not cross the yellow safety line while waiting, and follow the principle of letting passengers off before boarding.",4b5b343b3d31e535b0b3bf73dea9b9e21eefb5aba7abbc87644cf30bd2fd1c3b
+32B,S007_B,"Before the platform screen doors, please queue to wait for the train according to the ground arrows. Do not cross the yellow safety line while waiting. Follow the principle of letting passengers off first before boarding.",e8b054820d60ab9e27b549bc5100e195ede053ef1e1c2326541602c36aabf86c
+32B,S008_N,"At SanYuanQiao Station, you can transfer to Line 10; at DongZhiMen Station, you can transfer to Line 2 and Line 13.",b7f177e55eb5759da60c600ad65a3cdb961730e07c811fcb8f89d0eb90bbca21
+32B,S008_A,"At Sanyuanqiao Station, you can transfer to Line 10; at Dongzhimen Station, you can transfer to Line 2 and Line 13.",6ce039c452209f6458f25a104a6d4a83ec14f94e34100b4f9bc626459bd204e9
+32B,S008_B,"At Sanyuan Bridge Station, you can transfer to Line 10; at Dongzhimen Station, you can transfer to Line 2 and Line 13.",452fa259028eac8dec82baf05ce877315d70f691b591836500ff59fe6f5becfa
+32B,S009_N,"When purchasing or collecting tickets at a convenience store, an additional service fee of 10 yuan is required, except at OK便利店 where the service fee is 8 yuan.",6ea1f8936f3ca82d4ef48cbafbe6c3d01eeea3ec6b878b5ddf6352af3b3d1901
+32B,S009_A,"When purchasing or collecting tickets at a convenience store, in addition to the ticket price, a service fee of 10 yuan is also required, while OK便利店 charges a service fee of 8 yuan.",4f30b8fef9bd04628fd55c1d1a1ee63d36037211364a48b484e41dde0cc1e4b2
+32B,S009_B,"When purchasing or collecting tickets at a convenience store, in addition to the ticket price, a service fee of 10 yuan is also required, while OK便利店 charges a service fee of 8 yuan.",2431d11f96364068fb93167ca5ce10eefd322e173131ed79065dd813b30ecf85
+32B,S010_N,Nasi Lemak is traditionally eaten for breakfast. Its accompaniments usually include small sardines and eggs.,b2325bdf00a4e6f926124cd59d31a994fe25315eccc2ad72af414a0eec9ee8c9
+32B,S010_A,Nasi Lemak (coconut rice) is traditionally eaten for breakfast. Its accompaniments usually include small sardines and eggs.,60568817c09342c3c95c563afdfd0a343c47c6162490e2846204b550b5209cc9
+32B,S010_B,Nasi Lemak is traditionally eaten for breakfast. Its accompaniments usually include small sardines and eggs.,eb761b1ac083d1ec0b624fa9b41d3b5e60f800d900f542cd1944c25287b918dc
+32B,S011_N,"Pick-up point: Terminal 2, Pudong International Airport
+Time: 6:35～23:05
+Via: Terminal T2 of Hongqiao Airport, Hongqiao Railway Station",b36368640999d611519e1a11fb5a2a3ff2767c75adf1896cfadf3c2b2f53ec85
+32B,S011_A,"Pick-up Point: Pudong International Airport Terminal 2
+Time: 6:35～23:05
+Route: Via Hongqiao T2 terminal building, Hongqiao Railway Station",84c17384e7f8856868240a647e60f386ff958b61400cb53b52a182110597bd87
+32B,S011_B,"Pick-up point: Terminal 2, Pudong International Airport
+Time: 6:35～23:05
+Route: Via Hongqiao T2 terminal building, Hongqiao Railway Station",da7e4c140cf5387f61afde32bd1ed32c5e8344b5752652dcb95ce9223c2a8cf4
+32B,S012_N,"A 0.45-liter glass bottle of ""Saigon"" beer starts at 11,000 Vietnamese dong, but there is sometimes a deposit of 3,000 Vietnamese dong.",e01a0fbdd892696cf30da3732dae81d603fa3229153801f488274a96e3aac9b6
+32B,S012_A,"The ""Saigon"" beer in a 0.45-liter glass bottle starts at 11,000 Vietnamese Dong, but sometimes a deposit of 3,000 Vietnamese Dong may be charged.",b9de433353a5a479dada5fd1bf4f2b1f3eadd40ef741d352972f4467c82953c8
+32B,S012_B,"A 0.45-liter glass bottle of ""Saigon"" beer starts at 11,000 Vietnamese Dong, but there is sometimes a deposit of 3,000 Vietnamese Dong.",b39b517acbb346253ca6ff3e216ef6af5513321967199a1a2279b2dca29f60a7

@@ -1,0 +1,3 @@
+Translate the entire Chinese passage into English for a traveller. Use clear, natural English. Preserve every fact, condition and uncertainty. Return only the translation. Do not add advice, answer a question or insert facts from the reader’s goal.{goal_line}
+Chinese passage:
+{source_zh}

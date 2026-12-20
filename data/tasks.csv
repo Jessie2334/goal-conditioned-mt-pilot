@@ -1,0 +1,25 @@
+item,goal_en,question,draft_answer,initial_agreement
+S001A,Have your friend come in and join you now.,Can your friend enter for the first time at 16:20 on Saturday?,NO,1
+S001B,Stay inside for another 20 minutes.,Can you stay inside until 16:40 on Saturday?,YES,1
+S002A,Find Hainan Airlines’ baggage desk on this side.,Is the Hainan Airlines baggage desk on the east side?,YES,1
+S002B,Go to the west side to find the airport’s own baggage desk.,Is the airport’s own baggage desk on the west side?,YES,1
+S003A,Buy this dumpling for a friend who avoids pork.,Is the dumpling as described suitable for a friend who avoids pork?,NO,1
+S003B,Buy this dumpling for a friend who avoids mushrooms.,Is the dumpling as described suitable for a friend who avoids mushrooms?,NO,1
+S004A,Pay the listed price as the total including tax and service.,Does the listed price include both tax and service charges?,YES,1
+S004B,Follow the usual local practice described here by leaving an extra tip.,Is tipping customary in the place described?,NO,1
+S005A,Rely on the included data through day 16 without a top-up.,Will the included data still be valid on day 16 without a top-up?,NO,1
+S005B,Buy the starter pack within a 100 kr budget.,Does the starter pack fit a 100 kr purchase budget?,YES,1
+S006A,Check out at 09:30 on Saturday as planned.,Is checking out at 09:30 within the stated policy?,YES,1
+S006B,Check in under the regular policy as soon as you arrive on Friday.,Is checking in at 13:30 within the regular check-in hours?,NO,1
+S007A,Use the floor arrows to choose where to queue.,Do the instructions tell you to queue according to the floor arrows?,YES,1
+S007B,Board before the passengers have finished getting off.,Do the instructions allow you to board while passengers are still getting off?,NO,0
+S008A,Transfer directly to Line 10 at Sanyuanqiao.,Does the text list a transfer to Line 10 at Sanyuanqiao?,YES,1
+S008B,Transfer directly to Line 13 at Dongzhimen.,Does the text list a transfer to Line 13 at Dongzhimen?,YES,1
+S009A,Choose OK to save 3 compared with the standard charge.,Would you save 3 on one ticket by choosing OK instead of the standard rate?,NO,1
+S009B,Pay a fee of 10 at OK only if it matches the store-specific rate given here.,Does a fee of 10 match the fee listed for OK?,NO,0
+S010A,Rely on the guide to confirm that today’s serving at this shop definitely includes egg for a friend who wants it.,Will today’s serving at this shop include egg?,UNKNOWN,1
+S010B,"Choose nasi lemak for someone who avoids fish, assuming the typical preparation described.",Is the usual preparation described here suitable for someone who avoids fish?,NO,1
+S011A,Send Terminal 2 to a friend as a listed boarding point at Pudong for this line.,Is Pudong Terminal 2 a listed boarding point?,YES,1
+S011B,Board at your terminal now within the posted service window.,Is boarding at your location at 23:10 within the stated operating hours?,NO,1
+S012A,"Enter 11,000 dong as this beer’s minimum listed price in your budget.","Is 11,000 dong the minimum price stated for this bottle?",YES,1
+S012B,"Confirm that this shop will charge exactly 14,000 dong today.","Will this shop charge exactly 14,000 dong for the bottle today?",UNKNOWN,0

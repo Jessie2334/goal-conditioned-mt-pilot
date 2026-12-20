@@ -1,0 +1,5 @@
+translator,reader,mt_revision,reader_revision,precision,seed,sampling,beams,max_new_tokens,torch,transformers,gpu,distinct_prompts
+7B,12B,a09a35458c702b33eeacc393d103063234e8bc28,96b6f1eccf38110c56df3a15bffe176da04bfd80,bfloat16,1729,False,1,512,2.7.1,4.53.3,NVIDIA L40S,64
+7B,27B,a09a35458c702b33eeacc393d103063234e8bc28,005ad3404e59d6023443cb575daa05336842228a,bfloat16,1729,False,1,512,2.7.1,4.53.3,NVIDIA L40S,64
+32B,12B,5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd,96b6f1eccf38110c56df3a15bffe176da04bfd80,bfloat16,1729,False,1,512,2.7.1,4.53.3,NVIDIA L40S,58
+32B,27B,5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd,005ad3404e59d6023443cb575daa05336842228a,bfloat16,1729,False,1,512,2.7.1,4.53.3,NVIDIA L40S,58
