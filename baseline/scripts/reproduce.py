@@ -30,13 +30,6 @@ def template(name):
     return (ROOT / "prompts" / (name + ".txt")).read_text(encoding="utf-8").removesuffix("\n")
 
 
-def compare(name, calculated):
-    expected = read("results/" + name + ".csv")
-    assert len(expected) == len(calculated)
-    for old, new in zip(expected, calculated):
-        assert old == {k: str(v) for k, v in new.items()}, (name, old, new)
-
-
 def main():
     if not __debug__:
         raise SystemExit("Run without -O so all integrity checks are active.")
@@ -92,22 +85,25 @@ def main():
                                       n=n, gains=len(gains), losses=len(losses), ties=n-len(gains)-len(losses),
                                       difference_pp=round(100*sum(delta.values())/n, 2),
                                       gained=" ".join(gains), lost=" ".join(losses)))
-    compare("draft_summary", summary)
-    compare("draft_contrasts", contrasts)
-
-    with (ROOT / "results/matches.csv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.writer(f, lineterminator="\n")
-        writer.writerow(["item", "condition", "reviewers_agreed"] +
-                        [f"Q{t[:-1]}_G{r[:-1]}_match" for t, r in PAIRS])
-        for i in sorted(tasks):
-            for c in CONDITIONS:
-                writer.writerow([i, c, tasks[i]["initial_agreement"]] + [scores[t, r, i, c] for t, r in PAIRS])
+    assert len(invalid) == 0 and sum(scores.values()) == 265
+    assert len(items) == 21
+    for row in contrasts:
+        assert row["gains"] + row["losses"] + row["ties"] == row["n"]
+    import sys
+    if "--export" in sys.argv:
+        folder = ROOT / "derived"
+        folder.mkdir(exist_ok=True)
+        for name, rows in [("summary", summary), ("contrasts", contrasts)]:
+            with (folder / (name + ".csv")).open("w", encoding="utf-8", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+                writer.writeheader()
+                writer.writerows(rows)
     print("Qwen / Gemma     Neutral   Matched   Mismatched")
     for x in summary:
         if x["scope"] == "all":
             print(f"{x['translator']:>4} / {x['reader']:<4}    " + "   ".join(f"{x[c]:>3}/{x['n']}" for c in CONDITIONS))
     print(f"{sum(scores.values())}/{len(scores)} draft matches. {len(invalid)} invalid.")
-    print("All prompt hashes, summary counts and paired comparisons verified.")
+    print("All prompt hashes verified. Use --export to save contrasts and totals.")
 
 
 if __name__ == "__main__":

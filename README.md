@@ -1,62 +1,44 @@
-# When does a traveller’s goal help translation?
+# When does a traveller’s goal improve translation?
 
-Chinese to English · Pilot 02 · December 2026 · Preliminary results for supervisor discussion
+Chinese → English · Decision-making under a 40-word limit · Updated 25 December 2026
 
-**[Read three examples](examples/README.md)** · [One-page supervisor update](results/supervisor-update.pdf) · [Browse the passages](data/passages.csv) · [Reproduce the results](#reproduce-the-results)
+[Three worked examples](pilot/README.md) · [100-document study](scale100/README.md) · [Original baseline](baseline/README.md) · [Reproduce the checks](#reproduce-the-checks)
 
-A restaurant menu says the NETT price includes tax and service charges. When asked to translate for a traveller interested in tipping, one translator described the price as “before tax and service charge”. Both readers then concluded that the charges were excluded. This pilot asks when the goal changes the facts available to a reader and when the reader makes a different decision even with the same evidence.
+A traveller wants to know whether **their** whale-watching operator will give a briefing. The Chinese source says **most** operators do. All three English versions led the reader to answer UNKNOWN. Only the version translated for that goal preserved the reason why the answer was uncertain.
 
-## What changed?
+This project asks when telling a translator the reader’s goal helps preserve decisive evidence, and when the reader still gets the decision wrong.
 
-Each of 12 Chinese passages has two reader goals. The translator saw no goal (**neutral**), the reader’s actual goal (**matched**), or the other goal for the same passage (**mismatched**). The reader always saw the actual goal. Each cell below counts answers that matched the draft key for the same 24 questions.
+## Six-document pilot
 
-| Qwen2.5 translator | Gemma 3 reader | Neutral | Matched | Mismatched |
-|---|---|---:|---:|---:|
-| 7B | 12B | 21/24 | 22/24 | 21/24 |
-| 7B | 27B | 22/24 | 23/24 | 21/24 |
-| 32B | 12B | 22/24 | 22/24 | 22/24 |
-| 32B | 27B | 23/24 | 23/24 | 23/24 |
+Each document supports two questions. A **matched** translation uses the reader’s actual goal. A **neutral** translation receives no goal. An **other-goal** translation uses the second goal for that document. The reader always sees its own goal, situation and question.
 
-**Both matched-goal gains also occurred with the other goal.** With Qwen 7B, Gemma 12B recovered the bus-hours question and Gemma 27B recovered the check-out question. Neither recovery establishes that the *correct* goal caused the improvement. With Qwen 32B, each reader gave the same answer across conditions on every question.
+![Pilot results. Matched summaries retained sufficient evidence in 17 of 24 cases and supported 12 decisions. Neutral summaries retained sufficient evidence in 9 and supported 8.](pilot/results.png)
 
-![Draft matches by question and model combination. Crosses cluster on the ticket fee and museum questions.](results/comparison.png)
+The matched condition produced **four more supported decisions out of 24** than neutral. Across six paired documents the estimated difference was +16.7 percentage points, with a 95% interval from −15.1 to +48.4 points. Three documents improved, one declined and two tied. Both exception documents scored zero in every condition.
 
-The four combinations produced **265 draft matches and 23 misses**. All 288 responses passed the JSON parser. The ticket-fee and museum questions account for 18 misses. Repeated questions and shared translations mean these are dependent observations. The small pilot cannot establish a general effect of model size or predict human performance.
+A supported decision requires a correct answer, sufficient evidence in the English, reasoning that follows from that English and the situation, and no added case-specific answer. The pilot suggests a benefit for evidence retention. Six documents leave considerable uncertainty about the effect.
 
-## What still needs review?
+[Compare the responses](pilot/decisions.csv) · [Inspect the questions and source links](pilot/tasks.csv) · [See the document counts](pilot/by_document.csv)
 
-A supported decision requires both an adjudicated answer and a reason supported by the source and displayed English. Independent fidelity and reasoning reviews and the verified-English control are pending. The two initial reviewers judged feasibility in Chinese. They agreed on 21 questions and differed on S007B, S009B and S012B. The [sensitivity analysis](results/draft_summary.csv) shows that excluding those three leaves the matched-versus-neutral pattern unchanged.
+## 100-document study in progress
 
-## Explore the evidence
+**Qwen 7B delivered 1,460 of 1,500 English summaries (97.3%).** As of 25 December at 11:00 UTC, Qwen 32B and both Gemma readers were queued. The larger study has no reader or supported-decision scores yet. The delivery rate measures compliance with the automatic screen.
 
-| File | Contents |
+| Study | What you can inspect |
 |---|---|
-| [Passages](data/passages.csv) and [tasks](data/tasks.csv) | 12 sourced Chinese passages, English situations, 24 goals, questions and draft answers |
-| [Translations](data/translations.csv) | 72 full English texts, including repeated translations |
-| [Decisions](data/decisions.csv) | 288 raw model responses with answers, quotes, explanations and follow-ups |
-| [Matched answers](results/matches.csv) and [paired changes](results/draft_contrasts.csv) | Item-level scores, gains, losses and ties for each comparison |
-| [Translator prompt](prompts/translator.txt) and [reader prompt](prompts/reader.txt) | Original prompt formats before the model chat template |
-| [Model settings](data/models.csv) | Pinned model revisions, software versions and decoding parameters |
+| [100 new documents](scale100/README.md) | 200 questions, 1,500 Qwen 7B translation slots including 40 failures, model settings, prompts and evaluation design |
+| [Six difficult documents](pilot/README.md) | 72 planned decisions, revised pilot findings, evidence and reasoning examples |
+| [Original 12 passages](baseline/README.md) | 288 reader responses across four model combinations, with source attribution and scoring code |
 
-For example, `S004_B` is the translation of passage 4 for goal B. Pair it with item `S004A` for a mismatched trial. Join each decision to a translation by `translator` and `job`, to the question by `item`, and to the source by its four-character ID. The suffix `N` denotes a neutral translation. Model sizes are in billions of parameters.
+## Reproduce the checks
 
-## Reproduce the results
-
-From the repository root, run Python 3.10 or later. The first command requires only the standard library and uses the saved outputs.
+From the repository root, use Python 3.10 or later. Both commands work offline with the standard library.
 
 ```sh
-python3 scripts/reproduce.py
+python3 verify.py
+python3 baseline/scripts/reproduce.py
 ```
 
-The script reconstructs both sets of prompts, checks all 360 prompt hashes, applies the [original strict parser](scripts/schema.py), regenerates the item-level table, and verifies the full and restricted summaries and contrasts. For each comparison, the change in percentage points is `100 × (gains − losses) / paired questions`. The optional chart requires Matplotlib.
+The first command checks the pilot counts and paired interval, rebuilds the larger study’s input plan, and replays the delivery screen on all 1,500 final outputs. The second verifies the original prompt hashes and draft answer matches. The [study notes](scale100/README.md) explain which results require a GPU or a separate evaluator.
 
-```sh
-python3 -m pip install matplotlib
-python3 scripts/plot.py
-```
-
-This repository supports reanalysis of the saved inference outputs. It omits model weights, cluster configuration, human review records, interview material and private working files. Please keep it separate from blinded review packets.
-
-## Source credit
-
-Chinese excerpts are from [Chinese Wikivoyage](https://zh.wikivoyage.org/), credited to its contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [source table](data/passages.csv) links each passage to its revision. S011 combines three adjacent list fields with line breaks and removes list markers. English outputs are machine translations of the excerpts. The passages are research examples and may contain outdated travel information.
+These are historical research examples. Source credits and limitations appear with each study.

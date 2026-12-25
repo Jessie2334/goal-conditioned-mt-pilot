@@ -10,3 +10,8 @@ logs/
 runs/
 *.pem
 *.key
+
+baseline/derived/
+*.log
+*.jobid
+*.bundle
